@@ -129,7 +129,9 @@ def _looks_wiki(raw: str) -> bool:
 
 # ------------------------------------------------------------------------------------------------ parsing
 def _to_iast(s: str) -> str:
-    s = s.strip()
+    # zero-width (non-)joiners only shape Devanāgarī conjuncts ('पत्‍नी'); in IAST they are invisible noise that
+    # breaks search, quotes and speaker lines ('nāgapat‍nya ūcuḥ')
+    s = s.strip().replace("\u200d", "").replace("\u200c", "")
     if _DEVA.search(s):
         s = s.replace("॥", "||").replace("।", "|")
         return dev_to_iast(s)

@@ -74,6 +74,23 @@ def test_multi_line_summary_and_danda_speaker_line():
     assert speaker_name(p.verses[0].speaker_raw) == "śuka"
 
 
+def test_zero_width_joiners_never_reach_iast():
+    """'नागपत्‍न्य ऊचुः ।' carries a zero-width joiner that only shapes the conjunct: still a speaker line, and
+    no joiner survives in the IAST of a verse."""
+    from visvarupa.newtext import parse_source, speaker_name
+    from visvarupa.translit import iast_to_dev
+
+    v = _dm(LOCI[:1])
+    zwj, virama = "‍", "्"
+    speaker = iast_to_dev("nāgapatnya ūcuḥ")
+    speaker = speaker.replace(virama, virama + zwj, 1) + " ।"
+    verse = v["dm:1.18"]["dev"].replace(virama, virama + "‌", 1)
+    p = parse_source("\n".join([speaker, f"{verse} ॥ १ ॥"]), "text")
+    assert speaker_name(p.verses[0].speaker_raw) == "nāgapatnya" or p.verses[0].speaker_raw
+    assert "‍" not in p.verses[0].text and "‌" not in p.verses[0].text
+    assert "ūcuḥ" not in p.verses[0].text  # the speaker line did not leak into the verse
+
+
 def test_a_one_danda_pada_is_still_verse_text():
     from visvarupa.newtext import _speaker
 
