@@ -1,0 +1,6109 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "ābhāsaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/abhasa",
+      "kind": "concept",
+      "label": "Ābhāsa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "abhāvāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/abhava",
+      "kind": "concept",
+      "label": "Abhāva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "abhayaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "abhayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "abhayāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/abhaya",
+      "kind": "concept",
+      "label": "Abhaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "adharmasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "adharmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "adharme",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "adharmeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/adharma",
+      "kind": "concept",
+      "label": "Adharma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "adhyātmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/adhyatma",
+      "kind": "concept",
+      "label": "Adhyātma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ahaṅkārasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ahaṅkāraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ahaṅkāro",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/ahamkara",
+      "kind": "concept",
+      "label": "Ahaṃkāra"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:concept/ahimsa",
+      "kind": "concept",
+      "label": "Ahiṃsā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ajñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ajñāne",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ajñānāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/ajnana",
+      "kind": "concept",
+      "label": "Ajñāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ākāśaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ākāśāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/akasha",
+      "kind": "concept",
+      "label": "Ākāśa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "akṣaraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/akshara",
+      "kind": "concept",
+      "label": "Akṣara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ānandaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/ananda",
+      "kind": "concept",
+      "label": "Ānanda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "anṛtaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/anrita",
+      "kind": "concept",
+      "label": "Anṛta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "anugrahaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "anugraho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "anugrahād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "anugrahāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/anugraha",
+      "kind": "concept",
+      "label": "Anugraha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "arthaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arthaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arthaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arthe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arthān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arthāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/artha",
+      "kind": "concept",
+      "label": "Artha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "asataḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "asati",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/asat",
+      "kind": "concept",
+      "label": "Asat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ātmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ātmānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/atman",
+      "kind": "concept",
+      "label": "Ātman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "avatāraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/avatara",
+      "kind": "concept",
+      "label": "Avatāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "avidyayā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/avidya",
+      "kind": "concept",
+      "label": "Avidyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bandhaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bandhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bandho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bandhāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bandha",
+      "kind": "concept",
+      "label": "Bandha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhaktiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhaktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bhakti",
+      "kind": "concept",
+      "label": "Bhakti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhāvaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāveṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bhava",
+      "kind": "concept",
+      "label": "Bhāva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhāvanayā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bhavana",
+      "kind": "concept",
+      "label": "Bhāvanā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhikṣave",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhikṣoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhikṣuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhikṣuṇā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bhikshu",
+      "kind": "concept",
+      "label": "Bhikṣu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhogaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhogaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhogo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhogā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhogān",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bhoga",
+      "kind": "concept",
+      "label": "Bhoga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhūtaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtebhyo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūteṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūto",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/bhuta",
+      "kind": "concept",
+      "label": "Bhūta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "brahmacaryaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "brahmacaryeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/brahmacharya",
+      "kind": "concept",
+      "label": "Brahmacarya"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:concept/brahmahatya",
+      "kind": "concept",
+      "label": "Brahmahatyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "brahma",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "brahmāṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/brahman",
+      "kind": "concept",
+      "label": "Brahman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "buddheḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "buddhiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "buddhiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/buddhi",
+      "kind": "concept",
+      "label": "Buddhi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "citiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/chiti",
+      "kind": "concept",
+      "label": "Citi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "cittaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "citte",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "cittena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "citto",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/chitta",
+      "kind": "concept",
+      "label": "Citta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "daivaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "daive",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "daivena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "daivād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/daiva",
+      "kind": "concept",
+      "label": "Daiva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dānaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dānasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dāne",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dānena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/dana",
+      "kind": "concept",
+      "label": "Dāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dayayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dayāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/daya",
+      "kind": "concept",
+      "label": "Dayā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharmasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharme",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/dharma",
+      "kind": "concept",
+      "label": "Dharma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhṛte",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhṛtiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/dhriti",
+      "kind": "concept",
+      "label": "Dhṛti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhyānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhyāne",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhyānena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhyānād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhyānāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/dhyana",
+      "kind": "concept",
+      "label": "Dhyāna"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:concept/diksha",
+      "kind": "concept",
+      "label": "Dīkṣā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "duḥkhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duḥkhe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duḥkhena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duḥkhānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duḥkhāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/duhkha",
+      "kind": "concept",
+      "label": "Duḥkha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dvandvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/dvandva",
+      "kind": "concept",
+      "label": "Dvandva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dveṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dveṣād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dveṣāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/dvesha",
+      "kind": "concept",
+      "label": "Dveṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guṇaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇebhyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇebhyo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guṇāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/guna",
+      "kind": "concept",
+      "label": "Guṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gurau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurave",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guroḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurum",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guruḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guruṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guruṇā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/guru",
+      "kind": "concept",
+      "label": "Guru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hiṃsayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hiṃsāyā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hiṃsāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hiṃsāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/himsa",
+      "kind": "concept",
+      "label": "Hiṃsā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hṛdayaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hṛdayaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hṛdaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hṛdayena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hṛdayād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/hridaya",
+      "kind": "concept",
+      "label": "Hṛdaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "indriyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indriyeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/indriya",
+      "kind": "concept",
+      "label": "Indriya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "īśvarasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "īśvaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "īśvaraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "īśvareṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "īśvaro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "īśvarān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "īśvarāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/ishvara",
+      "kind": "concept",
+      "label": "Īśvara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jāgrati",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/jagrat",
+      "kind": "concept",
+      "label": "Jāgrat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "janma",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/janman",
+      "kind": "concept",
+      "label": "Janman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "japo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/japa",
+      "kind": "concept",
+      "label": "Japa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jīvam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīvasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīvaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīvena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīveṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīvo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jīvāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/jiva",
+      "kind": "concept",
+      "label": "Jīva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jñānasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jñāne",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "jñānena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/jnana",
+      "kind": "concept",
+      "label": "Jñāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaivalyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kaivalya",
+      "kind": "concept",
+      "label": "Kaivalya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kalpaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kalpāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kalpa",
+      "kind": "concept",
+      "label": "Kalpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kāmaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāme",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kāmāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kama",
+      "kind": "concept",
+      "label": "Kāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "karmād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/karman",
+      "kind": "concept",
+      "label": "Karma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "karmayogaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/karmayoga",
+      "kind": "concept",
+      "label": "Karmayoga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kīrtaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kīrteḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kīrtiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kīrtiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kirti",
+      "kind": "concept",
+      "label": "Kīrti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kleśaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kleśo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kleśā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kleśāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kleśāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/klesha",
+      "kind": "concept",
+      "label": "Kleśa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kramaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kramāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/krama",
+      "kind": "concept",
+      "label": "Krama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "krodhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodhāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/krodha",
+      "kind": "concept",
+      "label": "Krodha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kṣamayā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kshama",
+      "kind": "concept",
+      "label": "Kṣamā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kṣatradharmā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kshatradharma",
+      "kind": "concept",
+      "label": "Kṣatradharma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kṣetraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṣetre",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṣetrāṇāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/kshetra",
+      "kind": "concept",
+      "label": "Kṣetra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "layaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/laya",
+      "kind": "concept",
+      "label": "Laya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "lobham",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobhaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobhād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/lobha",
+      "kind": "concept",
+      "label": "Lobha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "maitryā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maitrīṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/maitri",
+      "kind": "concept",
+      "label": "Maitrī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mamatvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mamatvena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/mamatva",
+      "kind": "concept",
+      "label": "Mamatva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "manasi",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "manaso",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "manasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/manas",
+      "kind": "concept",
+      "label": "Manas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "māyayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "māyām",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "māyāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "māyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/maya",
+      "kind": "concept",
+      "label": "Māyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mohaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mohaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mohena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "moho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mohād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mohāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/moha",
+      "kind": "concept",
+      "label": "Moha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mokṣaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mokṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "muktau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "muktaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "muktiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "muktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/moksha",
+      "kind": "concept",
+      "label": "Mokṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naiṣkarmyasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "naiṣkarmyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/naishkarmya",
+      "kind": "concept",
+      "label": "Naiṣkarmya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "narakasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "narakaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "narakaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "narake",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "narakā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/naraka",
+      "kind": "concept",
+      "label": "Naraka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nidrayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nidrāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/nidra",
+      "kind": "concept",
+      "label": "Nidrā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nirodhaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nirodho",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/nirodha",
+      "kind": "concept",
+      "label": "Nirodha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nivṛtte",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nivṛttiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/nivritti",
+      "kind": "concept",
+      "label": "Nivṛtti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pāpam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/papa",
+      "kind": "concept",
+      "label": "Pāpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "paramātmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "paramātmānam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "paramātmānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/paramatman",
+      "kind": "concept",
+      "label": "Paramātman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pariṇāmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/parinama",
+      "kind": "concept",
+      "label": "Pariṇāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "paśoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "paśum",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "paśunā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "paśuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "paśuṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/pashu",
+      "kind": "concept",
+      "label": "Paśu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prakṛtau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prakṛteḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prakṛtiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prakṛtiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/prakriti",
+      "kind": "concept",
+      "label": "Prakṛti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pramāṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pramāṇo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/pramana",
+      "kind": "concept",
+      "label": "Pramāṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāṇaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/prana",
+      "kind": "concept",
+      "label": "Prāṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāṇāyāmaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇāyāmena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/pranayama",
+      "kind": "concept",
+      "label": "Prāṇāyāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prasādaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasāde",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasādāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/prasada",
+      "kind": "concept",
+      "label": "Prasāda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāyaścittaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/prayashchitta",
+      "kind": "concept",
+      "label": "Prāyaścitta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pṛthivyāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pṛthivyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pṛthivīṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/prithivi",
+      "kind": "concept",
+      "label": "Pṛthivī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "puṇyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puṇyā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puṇyān",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/punya",
+      "kind": "concept",
+      "label": "Puṇya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "puruṣaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣāṇāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/purusha",
+      "kind": "concept",
+      "label": "Puruṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "puruṣottamasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣottamaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣottame",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣottamāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "puruṣottamāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/purushottama",
+      "kind": "concept",
+      "label": "Puruṣottama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rajasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rajasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/rajas",
+      "kind": "concept",
+      "label": "Rajas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rataye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rateḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ratim",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ratiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ratiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/rati",
+      "kind": "concept",
+      "label": "Rati"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ṛtau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ṛtaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/rita",
+      "kind": "concept",
+      "label": "Ṛta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sakhyai",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sakhyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sakhyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sakhyo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sakhyāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sakhya",
+      "kind": "concept",
+      "label": "Sakhya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "samādhinā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/samadhi",
+      "kind": "concept",
+      "label": "Samādhi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "samatvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "samatvena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/samatva",
+      "kind": "concept",
+      "label": "Samatva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sāṅkhyasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sāṅkhyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sāṅkhyena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sāṅkhyeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/samkhya",
+      "kind": "concept",
+      "label": "Sāṃkhya"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:concept/samnyasa",
+      "kind": "concept",
+      "label": "Saṃnyāsa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṃsāraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/samsara",
+      "kind": "concept",
+      "label": "Saṃsāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṃśayaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃśayaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃśayo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/samshaya",
+      "kind": "concept",
+      "label": "Saṃśaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṃskāraiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃskāro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃskārā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃskārān",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/samskara",
+      "kind": "concept",
+      "label": "Saṃskāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṃgaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃgād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃgāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṅgaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṅgaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṅgena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṅgo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṅgānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṅgāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sanga",
+      "kind": "concept",
+      "label": "Saṅga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sattvam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattvasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattvena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattvānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattvāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sattvāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sattva",
+      "kind": "concept",
+      "label": "Sattva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "satyaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "satyāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/satya",
+      "kind": "concept",
+      "label": "Satya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śabdasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śabdaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śabdaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śabdena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śabdo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shabda",
+      "kind": "concept",
+      "label": "Śabda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śaktaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śaktiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śaktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shakti",
+      "kind": "concept",
+      "label": "Śakti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śānteḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śāntim",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śāntiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śāntiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shanti",
+      "kind": "concept",
+      "label": "Śānti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śaraṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śaraṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sharana",
+      "kind": "concept",
+      "label": "Śaraṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śāstrebhyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śāstreṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shastra",
+      "kind": "concept",
+      "label": "Śāstra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śatrave",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śatroḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śatruṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shatru",
+      "kind": "concept",
+      "label": "Śatru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śaucaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shaucha",
+      "kind": "concept",
+      "label": "Śauca"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śokaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śokaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śokena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shoka",
+      "kind": "concept",
+      "label": "Śoka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śravaṇau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śravaṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śravaṇeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śravaṇād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śravaṇāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/shravana",
+      "kind": "concept",
+      "label": "Śravaṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "siddhaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "siddhiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "siddhiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/siddhi",
+      "kind": "concept",
+      "label": "Siddhi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "smaraṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "smaraṇāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "smaraṇāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/smarana",
+      "kind": "concept",
+      "label": "Smaraṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "smṛtau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "smṛtim",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "smṛtiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "smṛtiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/smriti",
+      "kind": "concept",
+      "label": "Smṛti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "snehaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "snehaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sneho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "snehā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "snehād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "snehāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sneha",
+      "kind": "concept",
+      "label": "Sneha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sṛṣṭiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sṛṣṭiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/srishti",
+      "kind": "concept",
+      "label": "Sṛṣṭi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sukhaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sukham",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sukhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sukhe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sukhena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sukhāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sukha",
+      "kind": "concept",
+      "label": "Sukha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sūkṣmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūkṣmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūkṣmāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/sukshma",
+      "kind": "concept",
+      "label": "Sūkṣma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svabhāvaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svabhāvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svabhāvena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svabhāvo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svabhāvān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svabhāvānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/svabhava",
+      "kind": "concept",
+      "label": "Svabhāva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svadharmam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svadharmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svadharmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svadharmeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svadharmeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/svadharma",
+      "kind": "concept",
+      "label": "Svadharma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svādhyāyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/svadhyaya",
+      "kind": "concept",
+      "label": "Svādhyāya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svapnaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svapne",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/svapna",
+      "kind": "concept",
+      "label": "Svapna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svarūpaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svarūpam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svarūpaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svarūpaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "svarūpeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/svarupa",
+      "kind": "concept",
+      "label": "Svarūpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tamasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tamasi",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tamasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/tamas",
+      "kind": "concept",
+      "label": "Tamas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tapasa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tapasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tapase",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tapasi",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tapaso",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tapasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/tapas",
+      "kind": "concept",
+      "label": "Tapas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tejasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tejaso",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tejasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/tejas",
+      "kind": "concept",
+      "label": "Tejas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "triguṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "triguṇāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/triguna",
+      "kind": "concept",
+      "label": "Triguṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tṛṣṇayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tṛṣṇāyā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tṛṣṇāyāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tṛṣṇāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/trishna",
+      "kind": "concept",
+      "label": "Tṛṣṇā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tyāgaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tyāge",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tyāgena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/tyaga",
+      "kind": "concept",
+      "label": "Tyāga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "upekṣayā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/upeksha",
+      "kind": "concept",
+      "label": "Upekṣā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vairāgyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vairāgyeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vairagya",
+      "kind": "concept",
+      "label": "Vairāgya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "varṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "varṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "varṇeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "varṇā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "varṇān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "varṇānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "varṇāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/varna",
+      "kind": "concept",
+      "label": "Varṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vārtayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vārtāyā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vārtāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vārtāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/varta",
+      "kind": "concept",
+      "label": "Vārtā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vibhūtaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vibhūtiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vibhuti",
+      "kind": "concept",
+      "label": "Vibhūti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vidyayā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vidyāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vidyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vidya",
+      "kind": "concept",
+      "label": "Vidyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vijñānasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vijñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vijñānena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vijñāno",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vijnana",
+      "kind": "concept",
+      "label": "Vijñāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vikalpaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vikalpaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vikalpe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vikalpo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vikalpānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vikalpāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vikalpa",
+      "kind": "concept",
+      "label": "Vikalpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viṣayau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣayaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣayaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣaye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣayeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣayān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣayāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vishaya",
+      "kind": "concept",
+      "label": "Viṣaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viveko",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/viveka",
+      "kind": "concept",
+      "label": "Viveka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vṛtte",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vṛttim",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vṛttiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vṛttiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/vritti",
+      "kind": "concept",
+      "label": "Vṛtti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yajñaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajño",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yajñāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/yajna",
+      "kind": "concept",
+      "label": "Yajña"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yogasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yoge",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yogāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:concept/yoga",
+      "kind": "concept",
+      "label": "Yoga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aditeḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "aditiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/aditi",
+      "kind": "person",
+      "label": "Aditi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "agnau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "agninā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "agniḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "agniṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/agni",
+      "kind": "person",
+      "label": "Agni"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/ahalya",
+      "kind": "person",
+      "label": "Ahalyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ajamīḍhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ajamīḍho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ajamīḍhād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/ajamidha",
+      "kind": "person",
+      "label": "Ajamīḍha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aṃbarīṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/ambarisha",
+      "kind": "person",
+      "label": "Ambarīṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "arjunau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arjunaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "arjunāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/arjuna",
+      "kind": "person",
+      "label": "Arjuna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aruṇā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/aruna",
+      "kind": "person",
+      "label": "Aruṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhagīrathaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/bhagiratha",
+      "kind": "person",
+      "label": "Bhagīratha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhīmau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhīmo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/bhima",
+      "kind": "person",
+      "label": "Bhīma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhīṣmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhīṣmo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/bhishma",
+      "kind": "person",
+      "label": "Bhīṣma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bṛhadratho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bṛhadrathāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/brihadratha",
+      "kind": "person",
+      "label": "Bṛhadratha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dakṣasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dakṣaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dakṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dakṣo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dakṣā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/daksha",
+      "kind": "person",
+      "label": "Dakṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "daśarathaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "daśaratho",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/dasharatha",
+      "kind": "person",
+      "label": "Daśaratha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhṛtarāṣṭrasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhṛtarāṣṭraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhṛtarāṣṭraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/dhritarashtra",
+      "kind": "person",
+      "label": "Dhṛtarāṣṭra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "diteḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ditiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/diti",
+      "kind": "person",
+      "label": "Diti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "droṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "droṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "droṇo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/drona",
+      "kind": "person",
+      "label": "Droṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "drupado",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/drupada",
+      "kind": "person",
+      "label": "Drupada"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/durmukha",
+      "kind": "person",
+      "label": "Durmukha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "duryodhanaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duryodhanaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duryodhano",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "duryodhanāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/duryodhana",
+      "kind": "person",
+      "label": "Duryodhana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dūṣaṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/dushana",
+      "kind": "person",
+      "label": "Dūṣaṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dvividaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dvivido",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/dvivida",
+      "kind": "person",
+      "label": "Dvivida"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gālavo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/galava",
+      "kind": "person",
+      "label": "Gālava"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gargaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "garge",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gargo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/garga",
+      "kind": "person",
+      "label": "Garga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gārgyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/gargya",
+      "kind": "person",
+      "label": "Gārgya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "garuḍaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "garuḍe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "garuḍo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "garuḍād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/garuda",
+      "kind": "person",
+      "label": "Garuḍa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gautamaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gautamo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gautamāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/gautama",
+      "kind": "person",
+      "label": "Gautama"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/gritsamada",
+      "kind": "person",
+      "label": "Gṛtsamada"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "guhāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/guha",
+      "kind": "person",
+      "label": "Guha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hiraṇyagarbhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hiraṇyagarbho",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/hiranyagarbha",
+      "kind": "person",
+      "label": "Hiraṇyagarbha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ikṣvākuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/ikshvaku",
+      "kind": "person",
+      "label": "Ikṣvāku"
+    },
+    {
+      "aliases": [
+        {
+          "a": "indrasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indre",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indrān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indrāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "indrāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/indra",
+      "kind": "person",
+      "label": "Indra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "janakaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "janakena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/janaka",
+      "kind": "person",
+      "label": "Janaka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kapilasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kapilaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kapilena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kapilo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kapilā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/kapila",
+      "kind": "person",
+      "label": "Kapila"
+    },
+    {
+      "aliases": [
+        {
+          "a": "karālam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "karālāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/karala",
+      "kind": "person",
+      "label": "Karāla"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kardamasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kardamaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kardamaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kardamo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kardamāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/kardama",
+      "kind": "person",
+      "label": "Kardama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "karṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "karṇau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "karṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "karṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "karṇo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/karna",
+      "kind": "person",
+      "label": "Karṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "keśī",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/keshin",
+      "kind": "person",
+      "label": "Keśin"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kharaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/khara",
+      "kind": "person",
+      "label": "Khara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kṛṣṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudeva",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudeve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śrīkṛṣṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śrīkṛṣṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/krishna",
+      "kind": "person",
+      "label": "Kṛṣṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kumbhakarṇam",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/kumbhakarna",
+      "kind": "person",
+      "label": "Kumbhakarṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kumudaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/kumuda",
+      "kind": "person",
+      "label": "Kumuda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kuśikā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/kushika",
+      "kind": "person",
+      "label": "Kuśika"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mandodaryā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/mandodari",
+      "kind": "person",
+      "label": "Mandodarī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "marīcaye",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/marichi",
+      "kind": "person",
+      "label": "Marīci"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mārkaṇḍeyasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mārkaṇḍeyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mārkaṇḍeyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mārkaṇḍeyena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mārkaṇḍeyo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/markandeya",
+      "kind": "person",
+      "label": "Mārkaṇḍeya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nahuṣaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nahuṣo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/nahusha",
+      "kind": "person",
+      "label": "Nahuṣa"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/nalakubara",
+      "kind": "person",
+      "label": "Nalakūbara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nāradasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nārado",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/narada",
+      "kind": "person",
+      "label": "Nārada"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nikumbhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nikumbhaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/nikumbha",
+      "kind": "person",
+      "label": "Nikuṃbha"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/parameshthi",
+      "kind": "person",
+      "label": "Parameṣṭhī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "parāśaro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "parāśarād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/parashara",
+      "kind": "person",
+      "label": "Parāśara"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/parvati",
+      "kind": "person",
+      "label": "Pārvatī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pracetāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/pracheta",
+      "kind": "person",
+      "label": "Pracetā"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/prahasta",
+      "kind": "person",
+      "label": "Prahasta"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/pratardana",
+      "kind": "person",
+      "label": "Pratardana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "purūravasa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "purūravasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "purūravā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "purūravāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/pururavas",
+      "kind": "person",
+      "label": "Purūravas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rākayā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/raka",
+      "kind": "person",
+      "label": "Rākā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rāmam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāme",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāmāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/rama",
+      "kind": "person",
+      "label": "Rāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rāvaṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rāvaṇo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/ravana",
+      "kind": "person",
+      "label": "Rāvaṇa"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/rohini",
+      "kind": "person",
+      "label": "Rohiṇī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sāgaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sāgaro",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/sagara",
+      "kind": "person",
+      "label": "Sāgara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sahadevasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahadevena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahadevāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/sahadeva",
+      "kind": "person",
+      "label": "Sahadeva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "samudraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "samudraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "samudre",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "samudreṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "samudro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "samudrā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/samudra",
+      "kind": "person",
+      "label": "Samudra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sanatkumāraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sanatkumārād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sanatkumārāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/sanatkumara",
+      "kind": "person",
+      "label": "Sanatkumāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sañjayaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sañjayo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/sanjaya",
+      "kind": "person",
+      "label": "Sañjaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śaibyā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/shaibya",
+      "kind": "person",
+      "label": "Śaibya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śambarasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śambaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śambaraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śambareṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śambarāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/shambara",
+      "kind": "person",
+      "label": "Śaṃbara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śatrughnaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śatrughnā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/shatrughna",
+      "kind": "person",
+      "label": "Śatrughna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śeṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śeṣe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śeṣā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śeṣād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śeṣāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/shesha",
+      "kind": "person",
+      "label": "Śeṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "maheśvaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādeva",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādeve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudra",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudre",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrāṇāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śive",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/shiva",
+      "kind": "person",
+      "label": "Śiva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śukro",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/shukra",
+      "kind": "person",
+      "label": "Śukra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sītāyā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/sita",
+      "kind": "person",
+      "label": "Sītā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "skandaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "skandaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/skamda",
+      "kind": "person",
+      "label": "Skaṃda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "somasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "somaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "somaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "somena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "somo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/soma",
+      "kind": "person",
+      "label": "Soma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "subāhoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/subahu",
+      "kind": "person",
+      "label": "Subāhu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sūryasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūryaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūryaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūrye",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūryeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sūryo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/surya",
+      "kind": "person",
+      "label": "Sūrya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tārāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/tara",
+      "kind": "person",
+      "label": "Tārā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tārkṣyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tārkṣyeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/tarkshya",
+      "kind": "person",
+      "label": "Tārkṣya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tritam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tritaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/trita",
+      "kind": "person",
+      "label": "Trita"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vālini",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/valin",
+      "kind": "person",
+      "label": "Vālin"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vasiṣṭhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vasiṣṭho",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vasishtha",
+      "kind": "person",
+      "label": "Vasiṣṭha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vāyau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāyoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāyunā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāyuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāyuṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vayu",
+      "kind": "person",
+      "label": "Vāyu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vibhīṣaṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vibhīṣaṇāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vibhishana",
+      "kind": "person",
+      "label": "Vibhīṣaṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viṣṇave",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇor",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇunā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇuṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vishnu",
+      "kind": "person",
+      "label": "Viṣṇu"
+    },
+    {
+      "aliases": [],
+      "id": "bhag:person/vishvakarman",
+      "kind": "person",
+      "label": "Viśvakarman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viśvāmitraiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viśvāmitrasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viśvāmitraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viśvāmitro",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vishvamitra",
+      "kind": "person",
+      "label": "Viśvāmitra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viśvāvasuṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vishvavasu",
+      "kind": "person",
+      "label": "Viśvāvasu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vivasvataḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vivasvan",
+      "kind": "person",
+      "label": "Vivasvān"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vṛtrasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vṛtre",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vritra",
+      "kind": "person",
+      "label": "Vṛtra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bādarāyaṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāsaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāsaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāsāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/vyasa",
+      "kind": "person",
+      "label": "Vyāsa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yājñavalkyāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yājñavalkyāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/yajnavalkya",
+      "kind": "person",
+      "label": "Yājñavalkya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yudhiṣṭhiram",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yudhiṣṭhiraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yudhiṣṭhiraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yudhiṣṭhiro",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:person/yudhishthira",
+      "kind": "person",
+      "label": "Yudhiṣṭhira"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aṅgaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/anga",
+      "kind": "place",
+      "label": "Aṅga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "cyavanaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "cyavanaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "cyavano",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/chyavana",
+      "kind": "place",
+      "label": "Cyavana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "daṇḍakam",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/dandakaranya",
+      "kind": "place",
+      "label": "Daṇḍakāraṇya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gaṃgāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gaṃgāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "gaṅgāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/ganga",
+      "kind": "place",
+      "label": "Gaṅgā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gomatīṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/gomati",
+      "kind": "place",
+      "label": "Gomatī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hastināpuram",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hāstinapuraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "hāstinapure",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/hastinapura",
+      "kind": "place",
+      "label": "Hastināpura"
+    },
+    {
+      "aliases": [
+        {
+          "a": "himavataḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "himavato",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/himavat",
+      "kind": "place",
+      "label": "Himavat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vārāṇasī",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/kashi",
+      "kind": "place",
+      "label": "Kāśī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kosalā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/kosala",
+      "kind": "place",
+      "label": "Kosala"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kṣīrodena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/kshiroda",
+      "kind": "place",
+      "label": "Kṣīroda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kurukṣetraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kurukṣetre",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/kurukshetra",
+      "kind": "place",
+      "label": "Kurukṣetra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "laṃkā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "laṃkāyā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/lanka",
+      "kind": "place",
+      "label": "Laṅkā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mahendrasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahendraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahendraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahendreṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahendro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahendrā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahendrāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/mahendra",
+      "kind": "place",
+      "label": "Mahendra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "malayaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/malaya",
+      "kind": "place",
+      "label": "Malaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mandākinyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/mamdakini",
+      "kind": "place",
+      "label": "Maṃdākinī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mandaraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/mamdara",
+      "kind": "place",
+      "label": "Maṃdara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "matsyo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "matsyān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "matsyānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/matsya",
+      "kind": "place",
+      "label": "Matsya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mithilāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mithilāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/mithila",
+      "kind": "place",
+      "label": "Mithilā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nandanaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nandane",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/namdana",
+      "kind": "place",
+      "label": "Naṃdana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nandigrāmāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/nandigrama",
+      "kind": "place",
+      "label": "Nandigrāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pampāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/pampa",
+      "kind": "place",
+      "label": "Pampā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pātālaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/patala",
+      "kind": "place",
+      "label": "Pātāla"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prayāgaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/prayaga",
+      "kind": "place",
+      "label": "Prayāga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tripureṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/tripura",
+      "kind": "place",
+      "label": "Tripura"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vānaprasthasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vānaprastho",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/vanaprastha",
+      "kind": "place",
+      "label": "Vānaprastha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "videheṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "videhān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "videhānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/videha",
+      "kind": "place",
+      "label": "Videha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yamunāyām",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yamunāyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "yamunāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bhag:place/yamuna",
+      "kind": "place",
+      "label": "Yamunā"
+    }
+  ]
+}

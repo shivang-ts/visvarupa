@@ -1,0 +1,665 @@
+{
+  "count": 132,
+  "items": [
+    {
+      "id": "bhag:chapter/1.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [2, 4, 5] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.3",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [2, 4, 5] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.6",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [9, 10, 11] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.7",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [9, 10, 11] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.8",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [9, 10, 11] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.9",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [9, 10, 11] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.11",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 39 verses here, 40 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.13",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.15",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [15, 16, 18, 19, 20] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/1.16",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [16, 17, 19, 20, 21] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/2.2",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [25] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/2.7",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [16, 17, 19, 20, 21] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/3.13",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 50 verses here, 51 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/3.14",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 50 verses here, 51 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/3.25",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [33, 34, 35, 36, 37] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/3.31",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 48 verses here, 21 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/3.32",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 43 verses here, 48 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [50, 51, 53, 54, 55] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.2",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.6",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.14",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.21",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [43, 44, 46, 47, 48] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.22",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 3 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.23",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.24",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.26",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [13, 14, 16, 17, 18] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/4.29",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [29, 30, 32, 33, 34] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.4",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [10, 11, 13, 14, 15] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.9",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [2, 3, 4, 5, 6] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.13",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.16",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [7, 8, 10, 11, 12] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.18",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [26, 27, 29, 30, 31] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.19",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [22, 23, 25, 26, 27] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/5.26",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [37, 38, 40] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [42, 43, 45, 46, 47] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.2",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.3",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.4",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.5",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.6",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.7",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.8",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.9",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [31, 32, 44, 45, 46] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.10",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.11",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.12",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.14",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.15",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.16",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.17",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/6.18",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [1] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.2",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [1] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.3",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.4",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [6, 7, 9, 10, 11] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.5",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.7",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.8",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.9",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/7.10",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.3",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.4",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.5",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [1] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.7",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.8",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.10",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.11",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.12",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.13",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.15",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.16",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [21, 22, 24, 25, 26] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.18",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/8.21",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/9.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/9.4",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [13, 14, 16, 17, 18] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/9.5",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 27 verses here, 28 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/9.11",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 36 verses here, 35 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/9.24",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.2",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.3",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.23",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [33, 34, 35, 36, 37] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.30",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [8, 9, 13, 14, 15] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.33",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 40 verses here, 39 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.34",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.36",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [3, 4, 5, 6, 7] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.37",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 34 verses here, 33 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.45",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [23, 24, 25] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.46",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.47",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.50",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.51",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.52",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.53",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.54",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.56",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.58",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.59",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: fewer than nine in ten verses read like GRETIL's. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.60",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.61",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.65",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [11, 12, 14, 15, 16] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.66",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.71",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 46 verses here, 45 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.72",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 48 verses here, 46 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.78",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.82",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 49 verses here, 48 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.83",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.88",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/10.89",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [9, 10, 12, 13, 14] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.2",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 7 lines of text fall outside any verse. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.6",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.7",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.11",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.12",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.15",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.16",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.17",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse numbering runs [12, 13, 15, 16, 17] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.19",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.21",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.22",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.23",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.25",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/11.27",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/12.1",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: verse(s) [1] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/12.3",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/12.11",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: no verses parsed. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:chapter/12.12",
+      "kind": "source-repair",
+      "note": "Wikisource page withheld: 68 verses here, 69 in GRETIL. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+    },
+    {
+      "id": "bhag:gloss",
+      "kind": "gloss-gap",
+      "note": "No public-domain Indian English translation of the Bhāgavata is available as text: M.N. Dutt (Calcutta, 1895) is not digitised; Chatterjee (1895) is page images of skandha 1–2 only. Study renderings (visvarupa gloss) are the route; none yet."
+    },
+    {
+      "id": "bhag:extraction",
+      "kind": "extraction",
+      "note": "Only hub tags and speaker turns so far. Figures, places and events of the Bhāgavata (Yaśodā, Nanda, Kāliya, Govardhana, Sudāmā …) come from `visvarupa queue build bhagavata-purana`; skandha 10 first."
+    }
+  ]
+}

@@ -11,6 +11,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika"
       ]
     },
@@ -24,6 +25,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika",
         "yoga"
       ]
@@ -38,6 +40,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "upan"
       ]
@@ -80,6 +83,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -120,6 +124,7 @@
       "label": "Adhyātma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -147,6 +152,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh"
       ]
     },
@@ -159,6 +165,7 @@
       "label": "Ahiṃsā",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh",
         "yoga"
@@ -187,6 +194,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "yoga"
@@ -201,6 +209,7 @@
       "label": "Ākāśa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "trika",
         "yoga"
       ]
@@ -214,6 +223,7 @@
       "label": "Akṣara",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -243,6 +253,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika",
         "upan",
         "yoga"
@@ -270,6 +281,7 @@
       "label": "Anṛta",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "upan"
       ]
@@ -283,6 +295,7 @@
       "label": "Anugraha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "trika"
       ]
@@ -310,6 +323,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -336,6 +350,7 @@
       "label": "Asat",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -352,6 +367,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -369,6 +385,7 @@
       "label": "Avatāra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita"
       ]
@@ -383,6 +400,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "upan",
         "yoga"
       ]
@@ -423,6 +441,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -436,6 +455,7 @@
       "label": "Bhakti",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -452,6 +472,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika"
       ]
     },
@@ -465,6 +486,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -478,6 +500,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh"
       ]
     },
@@ -491,6 +514,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -517,6 +541,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -529,6 +554,7 @@
       "label": "Brahmacarya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "yoga"
       ]
@@ -542,6 +568,7 @@
       "label": "Brahmahatyā",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -557,6 +584,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "upan",
@@ -573,6 +601,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -602,6 +631,7 @@
       "label": "Citi",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "trika",
         "yoga"
@@ -617,6 +647,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -631,6 +662,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -644,6 +676,7 @@
       "label": "Dāna",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -660,6 +693,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -675,6 +709,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -691,6 +726,7 @@
       "label": "Dhṛti",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -705,6 +741,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "upan",
@@ -720,6 +757,7 @@
       "label": "Dīkṣā",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "trika"
       ]
@@ -747,6 +785,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -761,6 +800,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -774,6 +814,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -800,6 +841,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "upan",
@@ -829,6 +871,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika",
         "yoga"
       ]
@@ -843,6 +886,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -856,6 +900,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika"
       ]
     },
@@ -869,6 +914,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "upan",
         "yoga"
@@ -884,6 +930,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "trika",
@@ -901,6 +948,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika"
       ]
     },
@@ -914,6 +962,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "veda"
       ]
     },
@@ -926,6 +975,7 @@
       "label": "Japa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -953,6 +1003,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh"
       ]
     },
@@ -979,6 +1030,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -998,6 +1050,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -1010,6 +1063,7 @@
       "label": "Kalpa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -1024,6 +1078,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -1042,6 +1097,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -1059,6 +1115,7 @@
       "label": "Karmayoga",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -1072,6 +1129,7 @@
       "label": "Kīrti",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -1086,6 +1144,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -1098,6 +1157,7 @@
       "label": "Krama",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "trika",
         "yoga"
       ]
@@ -1111,6 +1171,7 @@
       "label": "Krodha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -1127,6 +1188,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -1140,6 +1202,7 @@
       "label": "Kṣatradharma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -1153,6 +1216,7 @@
       "label": "Kṣetra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -1167,6 +1231,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi"
       ]
     },
@@ -1180,6 +1245,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -1195,6 +1261,7 @@
       "label": "Maitrī",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -1209,6 +1276,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi"
       ]
     },
@@ -1222,6 +1290,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "trika",
@@ -1240,6 +1309,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -1259,6 +1329,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -1276,6 +1347,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -1293,6 +1365,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh"
       ]
     },
@@ -1306,6 +1379,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -1320,6 +1394,7 @@
       "label": "Nidrā",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -1334,6 +1409,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -1360,6 +1436,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "yoga"
       ]
@@ -1374,6 +1451,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -1389,6 +1467,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -1402,6 +1481,7 @@
       "label": "Pariṇāma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -1415,6 +1495,7 @@
       "label": "Paśu",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "trika",
         "veda"
       ]
@@ -1442,6 +1523,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -1459,6 +1541,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -1471,6 +1554,7 @@
       "label": "Prāṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -1489,6 +1573,7 @@
       "label": "Prāṇāyāma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "yoga"
       ]
@@ -1502,6 +1587,7 @@
       "label": "Prasāda",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "upan",
         "yoga"
@@ -1529,6 +1615,7 @@
       "label": "Prāyaścitta",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -1542,6 +1629,7 @@
       "label": "Pṛthivī",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "trika",
         "veda"
@@ -1570,6 +1658,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "ram",
         "yoga"
@@ -1585,6 +1674,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "trika",
@@ -1615,6 +1705,7 @@
       "label": "Puruṣottama",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -1642,6 +1733,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -1658,6 +1750,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "veda"
       ]
     },
@@ -1671,6 +1764,7 @@
       "label": "Ṛta",
       "origin": "curated",
       "packs": [
+        "bhag",
         "upan",
         "veda"
       ]
@@ -1697,6 +1791,7 @@
       "label": "Sakhya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "ram",
         "veda"
       ]
@@ -1711,6 +1806,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "upan",
         "yoga"
@@ -1726,6 +1822,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -1753,6 +1850,7 @@
       "label": "Sāṃkhya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -1767,6 +1865,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -1781,6 +1880,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh"
@@ -1796,6 +1896,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -1809,6 +1910,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -1821,6 +1923,7 @@
       "label": "Saṅga",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -1848,6 +1951,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -1865,6 +1969,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -1882,6 +1987,7 @@
       "label": "Śabda",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -1895,6 +2001,7 @@
       "label": "Śakti",
       "origin": "curated",
       "packs": [
+        "bhag",
         "devi",
         "trika"
       ]
@@ -1909,6 +2016,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -1923,6 +2031,7 @@
       "label": "Śaraṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -1951,6 +2060,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -1964,6 +2074,7 @@
       "label": "Śatru",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -1977,6 +2088,7 @@
       "label": "Śauca",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "yoga"
@@ -1992,6 +2104,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi"
       ]
     },
@@ -2005,6 +2118,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2019,6 +2133,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2032,6 +2147,7 @@
       "label": "Smaraṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita"
       ]
@@ -2045,6 +2161,7 @@
       "label": "Smṛti",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2058,6 +2175,7 @@
       "label": "Sneha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -2084,6 +2202,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "trika",
         "upan"
@@ -2112,6 +2231,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "yoga"
       ]
@@ -2126,6 +2246,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -2152,6 +2273,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita",
         "mbh"
@@ -2179,6 +2301,7 @@
       "label": "Svadharma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh",
         "ram"
@@ -2193,6 +2316,7 @@
       "label": "Svādhyāya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "upan",
         "yoga"
@@ -2208,6 +2332,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "trika",
         "yoga"
@@ -2238,6 +2363,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "trika",
         "yoga"
@@ -2267,6 +2393,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -2283,6 +2410,7 @@
       "label": "Tapas",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -2302,6 +2430,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -2317,6 +2446,7 @@
       "label": "Triguṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita"
       ]
@@ -2331,6 +2461,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2359,6 +2490,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "upan"
@@ -2374,6 +2506,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "yoga"
       ]
     },
@@ -2387,6 +2520,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "upan",
@@ -2403,6 +2537,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "gita"
       ]
     },
@@ -2415,6 +2550,7 @@
       "label": "Vārtā",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2441,6 +2577,7 @@
       "label": "Vibhūti",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "gita",
         "mbh"
@@ -2469,6 +2606,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "trika",
         "upan"
@@ -2484,6 +2622,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "gita"
       ]
@@ -2498,6 +2637,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "trika",
         "yoga"
       ]
@@ -2538,6 +2678,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2565,6 +2706,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "upan",
         "yoga"
@@ -2580,6 +2722,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "yoga"
       ]
@@ -2593,6 +2736,7 @@
       "label": "Yajña",
       "origin": "curated",
       "packs": [
+        "bhag",
         "devi",
         "gita",
         "mbh",
@@ -2611,6 +2755,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "gita",
         "mbh",
         "ram",
@@ -2640,6 +2785,7 @@
       "label": "Aditi",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "veda"
@@ -2654,6 +2800,7 @@
       "label": "Agni",
       "origin": "curated",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -2667,8 +2814,9 @@
       ],
       "kind": "person",
       "label": "Ahalyā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -2682,6 +2830,7 @@
       "label": "Ajamīḍha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -2693,8 +2842,9 @@
       ],
       "kind": "person",
       "label": "Ambarīṣa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -2721,6 +2871,7 @@
       "label": "Arjuna",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ],
@@ -2737,6 +2888,7 @@
       "label": "Aruṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -2788,8 +2940,9 @@
       ],
       "kind": "person",
       "label": "Bhagīratha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -2803,6 +2956,7 @@
       "label": "Bhīma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ],
@@ -2819,6 +2973,7 @@
       "label": "Bhīṣma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -2832,6 +2987,7 @@
       "label": "Bṛhadratha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "upan"
@@ -2846,6 +3002,7 @@
       "label": "Dakṣa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -2870,8 +3027,9 @@
       ],
       "kind": "person",
       "label": "Daśaratha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -2898,6 +3056,7 @@
       "label": "Dhṛtarāṣṭra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -2922,8 +3081,9 @@
       ],
       "kind": "person",
       "label": "Diti",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -2937,6 +3097,7 @@
       "label": "Droṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -2950,6 +3111,7 @@
       "label": "Drupada",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -2963,6 +3125,7 @@
       "label": "Durmukha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -2976,6 +3139,7 @@
       "label": "Duryodhana",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -2987,8 +3151,9 @@
       ],
       "kind": "person",
       "label": "Dūṣaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3000,8 +3165,9 @@
       ],
       "kind": "person",
       "label": "Dvivida",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3015,6 +3181,7 @@
       "label": "Gālava",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3041,6 +3208,7 @@
       "label": "Garga",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3054,6 +3222,7 @@
       "label": "Gārgya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "veda"
@@ -3068,6 +3237,7 @@
       "label": "Garuḍa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -3082,6 +3252,7 @@
       "label": "Gautama",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "ram",
         "veda"
       ]
@@ -3095,6 +3266,7 @@
       "label": "Gṛtsamada",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3106,8 +3278,9 @@
       ],
       "kind": "person",
       "label": "Guha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3137,6 +3310,7 @@
       "label": "Hiraṇyagarbha",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3150,6 +3324,7 @@
       "label": "Ikṣvāku",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -3163,6 +3338,7 @@
       "label": "Indra",
       "origin": "curated",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -3207,6 +3383,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "bhag",
         "mbh",
         "ram",
         "upan"
@@ -3258,8 +3435,9 @@
       ],
       "kind": "person",
       "label": "Kapila",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3273,6 +3451,7 @@
       "label": "Karāla",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -3284,8 +3463,9 @@
       ],
       "kind": "person",
       "label": "Kardama",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3299,6 +3479,7 @@
       "label": "Karṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -3325,6 +3506,7 @@
       "label": "Keśin",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3336,8 +3518,9 @@
       ],
       "kind": "person",
       "label": "Khara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3354,6 +3537,7 @@
       "label": "Kṛṣṇa",
       "origin": "curated",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -3379,8 +3563,9 @@
       ],
       "kind": "person",
       "label": "Kumbhakarṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3392,8 +3577,9 @@
       ],
       "kind": "person",
       "label": "Kumuda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3407,6 +3593,7 @@
       "label": "Kuśika",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3457,8 +3644,9 @@
       ],
       "kind": "person",
       "label": "Mandodarī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3509,8 +3697,9 @@
       ],
       "kind": "person",
       "label": "Marīci",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3524,6 +3713,7 @@
       "label": "Mārkaṇḍeya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -3574,8 +3764,9 @@
       ],
       "kind": "person",
       "label": "Nahuṣa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3587,8 +3778,9 @@
       ],
       "kind": "person",
       "label": "Nalakūbara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3602,6 +3794,7 @@
       "label": "Nārada",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "upan"
@@ -3614,8 +3807,9 @@
       ],
       "kind": "person",
       "label": "Nikuṃbha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3642,6 +3836,7 @@
       "label": "Parameṣṭhī",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3655,6 +3850,7 @@
       "label": "Parāśara",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3695,6 +3891,7 @@
       "label": "Pārvatī",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -3706,8 +3903,9 @@
       ],
       "kind": "person",
       "label": "Pracetā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3719,8 +3917,9 @@
       ],
       "kind": "person",
       "label": "Prahasta",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3734,6 +3933,7 @@
       "label": "Pratardana",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "upan"
       ]
@@ -3747,6 +3947,7 @@
       "label": "Purūravas",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3760,6 +3961,7 @@
       "label": "Rākā",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -3774,6 +3976,7 @@
       "label": "Rāma",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3798,8 +4001,9 @@
       ],
       "kind": "person",
       "label": "Rāvaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3824,8 +4028,9 @@
       ],
       "kind": "person",
       "label": "Rohiṇī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3837,8 +4042,9 @@
       ],
       "kind": "person",
       "label": "Sāgara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3850,8 +4056,9 @@
       ],
       "kind": "person",
       "label": "Sahadeva",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3878,6 +4085,7 @@
       "label": "Samudra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "ram"
       ]
@@ -3891,6 +4099,7 @@
       "label": "Sanatkumāra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "upan"
       ]
@@ -3904,6 +4113,7 @@
       "label": "Sañjaya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -3928,8 +4138,9 @@
       ],
       "kind": "person",
       "label": "Śaibya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3941,8 +4152,9 @@
       ],
       "kind": "person",
       "label": "Śaṃbara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3967,8 +4179,9 @@
       ],
       "kind": "person",
       "label": "Śatrughna",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -3982,6 +4195,7 @@
       "label": "Śeṣa",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -3999,6 +4213,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -4016,6 +4231,7 @@
       "label": "Śukra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -4066,8 +4282,9 @@
       ],
       "kind": "person",
       "label": "Sītā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ],
@@ -4082,8 +4299,9 @@
       ],
       "kind": "person",
       "label": "Skaṃda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4097,6 +4315,7 @@
       "label": "Soma",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "veda"
@@ -4109,8 +4328,9 @@
       ],
       "kind": "person",
       "label": "Subāhu",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4166,6 +4386,7 @@
       "label": "Sūrya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -4193,8 +4414,9 @@
       ],
       "kind": "person",
       "label": "Tārā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4208,6 +4430,7 @@
       "label": "Tārkṣya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -4234,6 +4457,7 @@
       "label": "Trita",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -4284,8 +4508,9 @@
       ],
       "kind": "person",
       "label": "Vālin",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4312,6 +4537,7 @@
       "label": "Vasiṣṭha",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "veda"
@@ -4326,6 +4552,7 @@
       "label": "Vāyu",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -4339,8 +4566,9 @@
       ],
       "kind": "person",
       "label": "Vibhīṣaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4394,6 +4622,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "bhag",
         "devi",
         "mbh",
         "ram",
@@ -4409,6 +4638,7 @@
       "label": "Viśvakarman",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "veda"
@@ -4423,6 +4653,7 @@
       "label": "Viśvāmitra",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram",
         "veda"
@@ -4437,6 +4668,7 @@
       "label": "Viśvāvasu",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "veda"
       ]
@@ -4450,6 +4682,7 @@
       "label": "Vivasvān",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "veda"
       ]
@@ -4463,6 +4696,7 @@
       "label": "Vṛtra",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -4479,6 +4713,7 @@
       "label": "Vyāsa",
       "origin": "curated",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -4492,6 +4727,7 @@
       "label": "Yājñavalkya",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "upan",
         "veda"
@@ -4506,6 +4742,7 @@
       "label": "Yudhiṣṭhira",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "gita",
         "mbh"
       ]
@@ -4517,8 +4754,9 @@
       ],
       "kind": "place",
       "label": "Aṅga",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4543,8 +4781,9 @@
       ],
       "kind": "place",
       "label": "Cyavana",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4559,6 +4798,7 @@
       "label": "Daṇḍakāraṇya",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4572,6 +4812,7 @@
       "label": "Gaṅgā",
       "origin": "curated",
       "packs": [
+        "bhag",
         "devi",
         "mbh",
         "ram"
@@ -4597,8 +4838,9 @@
       ],
       "kind": "place",
       "label": "Gomatī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4613,6 +4855,7 @@
       "label": "Hastināpura",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh"
       ]
     },
@@ -4625,6 +4868,7 @@
       "label": "Himavat",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -4678,6 +4922,7 @@
       "label": "Kāśī",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4702,8 +4947,9 @@
       ],
       "kind": "place",
       "label": "Kosala",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4717,6 +4963,7 @@
       "label": "Kṣīroda",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "ram"
       ]
@@ -4730,6 +4977,7 @@
       "label": "Kurukṣetra",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh"
       ]
     },
@@ -4742,6 +4990,7 @@
       "label": "Laṅkā",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4766,8 +5015,9 @@
       ],
       "kind": "place",
       "label": "Mahendra",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4779,8 +5029,9 @@
       ],
       "kind": "place",
       "label": "Malaya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4792,8 +5043,9 @@
       ],
       "kind": "place",
       "label": "Maṃdākinī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4805,8 +5057,9 @@
       ],
       "kind": "place",
       "label": "Maṃdara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4818,8 +5071,9 @@
       ],
       "kind": "place",
       "label": "Matsya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4833,6 +5087,7 @@
       "label": "Mithilā",
       "origin": "curated",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4846,6 +5101,7 @@
       "label": "Naṃdana",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -4857,8 +5113,9 @@
       ],
       "kind": "place",
       "label": "Nandigrāma",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4870,8 +5127,9 @@
       ],
       "kind": "place",
       "label": "Pampā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4885,6 +5143,7 @@
       "label": "Pātāla",
       "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "devi",
         "mbh"
       ]
@@ -4896,8 +5155,9 @@
       ],
       "kind": "place",
       "label": "Prayāga",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4936,8 +5196,9 @@
       ],
       "kind": "place",
       "label": "Tripura",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4949,8 +5210,9 @@
       ],
       "kind": "place",
       "label": "Vānaprastha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4962,8 +5224,9 @@
       ],
       "kind": "place",
       "label": "Videha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]
@@ -4988,8 +5251,9 @@
       ],
       "kind": "place",
       "label": "Yamunā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "bhag",
         "mbh",
         "ram"
       ]

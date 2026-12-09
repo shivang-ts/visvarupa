@@ -272,7 +272,7 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     const d = await g.json();
     assert.equal(d.status, "ok");
     assert.equal(d.tools.length, 6);
-    assert.equal(d.canon.texts, 9);
+    assert.equal(d.canon.texts, 10);
     const sse = await handleMcp(new Request("http://localhost/api/mcp", { headers: { accept: "text/event-stream" } }), getCanon);
     assert.equal(sse.status, 405);
     const o = await handleMcp(new Request("http://localhost/api/mcp", { method: "OPTIONS" }), getCanon);
