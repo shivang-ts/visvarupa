@@ -54,6 +54,11 @@ _DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 _NUM = r"[0-9०-९]+(?:\s*[.,:\-]\s*[0-9०-९]+)*"
 _FENCE = r"(?:\|\||//|॥|।।)"
 _MARK = re.compile(rf"{_FENCE}\s*(?:[A-Za-z][A-Za-z_\-]*[ _]?)?({_NUM})\s*{_FENCE}\s*$")
+_EMPTY_MARK = re.compile(rf"{_FENCE}\s*{_FENCE}\s*$")  # '॥ ॥': a verse whose number the source dropped
+_BARE_MARK = re.compile(r"(?<=\S)\s+([0-9०-९]{1,3})\s*$")  # 'text  12': only in a source with no fenced marker
+_ANNOTATION = re.compile(r"\(\s*[^()|॥।]{1,40}?\s*\)")  # a line that is only '( अनुष्टुप् )': a metre label
+_SUMMARY_END = re.compile(r"\s[-–—]\s*$")  # 'गोवर्धनधारणम् -': an editor's chapter summary before the first verse
+_PREFIXED = re.compile(r"^([0-9]+(?:\.[0-9]+)*)=(.+)$")  # '10.25=page.wiki': the unit address of a one-chapter page
 _DEVA = re.compile(r"[ऀ-ॿ]")
 _TOKEN = re.compile(r"[a-zāīūṛṝḷḹṃṁḥṅñṭḍṇśṣ'’]+")
 DEFAULT_LEVELS = {1: ["verse"], 2: ["chapter", "verse"], 3: ["book", "chapter", "verse"],
@@ -142,9 +147,10 @@ def _speaker(iast_line: str) -> str | None:
     """'janaka uvāca ||' / 'ṛṣiruvāca' / 'devā ūcuḥ' → the speaker line itself (normalised), else None.
     A half-verse ends in a single daṇḍa and is never a speaker line; nor is a line of more than three words."""
     t = iast_line.strip()
-    if re.search(r"(?<!\|)\|\s*$", t) or len(t.split()) > 3:
+    # a pāda of eight syllables can end in one daṇḍa; 'śrīśuka uvāca |' (two words) is too short to be one
+    if len(t.split()) > 3 or (re.search(r"(?<!\|)\|\s*$", t) and len(t.rstrip(" |").split()) > 2):
         return None
-    t = re.sub(r"[|/\s]+$", "", t).strip().lower()
+    t = re.sub(r"[|/\s\-–—]+$", "", t).strip().lower()  # 'śrīśuka uvāca -': some editions dash the speaker line
     return t if _SPK.match(t) else None
 
 
@@ -249,9 +255,13 @@ def parse_source(raw: str, kind: str) -> Parsed:
         if _looks_wiki(raw):
             raw = clean_wikitext(raw)
             st["wikitext"] = 1
+        # a source without a single fenced marker numbers its verses bare at line end ('text  12')
+        bare = not any(_MARK.search(x.strip()) or _EMPTY_MARK.search(x.strip()) for x in raw.splitlines())
         buf: list[str] = []
         spk: str | None = None
         pending_name: str | None = None
+        colophon: str | None = None  # IAST of an open colophon: its numbered tail ('…'dhyāyaḥ ॥ 25 ॥) is no verse
+        colophon_named = False
         # chapter names are tied to verse positions and resolved to units after marker repair (a colophon can
         # follow a verse whose marker dropped its chapter): (verse index, name, overrides a heading's name?)
         named: list[tuple[int, str, bool]] = []
@@ -260,6 +270,7 @@ def parse_source(raw: str, kind: str) -> Parsed:
                 if buf:
                     st["dropped_lines"] += len(buf)
                 buf = []
+                colophon = None
                 h = _to_iast(line[1:]).strip(" |")
                 tidy = _tidy_name(h) if h and not re.search(r"[0-9]", h) else ""
                 pending_name = tidy or pending_name
@@ -269,23 +280,52 @@ def parse_source(raw: str, kind: str) -> Parsed:
                 continue
             if re.fullmatch(r"[0-9]+(\s*\([0-9]+\))?", t):  # alternate-edition chapter numbers ("81(78)")
                 continue
+            if _ANNOTATION.fullmatch(t):  # '( अनुष्टुप् )': the editor's metre label, not verse text
+                st["annotations"] += 1
+                continue
             if not _MARK.search(t) and _is_heading(_to_iast(t)):
                 if buf:
                     st["dropped_lines"] += len(buf)
                 buf = []
                 st["headings"] += 1
                 continue
-            m = _MARK.search(t)
-            if m:
-                buf.append(t[:m.start()])
+            if bare:
+                m = None if _is_colophon(_to_iast(t)) else _BARE_MARK.search(t)
+                empty = None
+            else:
+                m = _MARK.search(t)
+                empty = None if m else _EMPTY_MARK.search(t)
+            head = _to_iast(t[:m.start()]) if m else ""
+            one_line = bool(m) and colophon is None and _is_colophon(head)  # 'iti … 'dhyāyaḥ ॥ 1 ॥' on one line
+            if one_line or (m and colophon is not None and re.search(r"(?:a|')dh?yāy", head)):
+                # a numbered colophon ('…pañcaviṃśo'dhyāyaḥ ॥ २५ ॥' after its 'iti …' line) closes the chapter;
+                # its number is the chapter's, never a verse's
+                st["colophons" if one_line else "colophon_tails"] += 1
+                if buf and one_line:
+                    st["dropped_lines"] += len(buf)
+                n = None if colophon_named and not one_line else _colophon_name(f"{colophon or ''} {head}".lower())
+                if n and out:
+                    named.append((len(out) - 1, n, True))
+                buf, colophon = [], None
+                continue
+            if m or empty:
+                hit = m or empty
+                buf.append(t[:hit.start()])
                 text = " ".join(x.strip() for x in buf if x.strip())
                 if text:
-                    v = Verse(_path_of(m.group(1)), _to_iast(text).rstrip(" |/"), spk)
+                    if m:
+                        path = _path_of(m.group(1))
+                        if bare:
+                            st["bare_marks"] += 1
+                    else:  # '॥ ॥': the number the source dropped is the previous verse's plus one
+                        path = (*out[-1].path[:-1], out[-1].path[-1] + 1) if out else (1,)
+                        st["repaired_empty_marks"] += 1
+                    v = Verse(path, _to_iast(text).rstrip(" |/"), spk)
                     if pending_name:
                         named.append((len(out), pending_name, False))
                         pending_name = None
                     out.append(v)
-                buf, spk = [], None
+                buf, spk, colophon = [], None, None
                 continue
             iast = _to_iast(t)
             sp = _speaker(iast)
@@ -303,6 +343,13 @@ def parse_source(raw: str, kind: str) -> Parsed:
                 n = _colophon_name(iast.lower())
                 if n and out:
                     named.append((len(out) - 1, n, True))
+                colophon, colophon_named = iast, bool(n)
+                continue
+            if (not out or colophon is not None) and spk is None and _SUMMARY_END.search(t):
+                # 'कोपान् … गोवर्धनधारणम् -': an editor's summary of the chapter to come, on one line or several,
+                # before its first verse and its first speaker line
+                st["summaries"] += 1
+                buf = []
                 continue
             buf.append(t)
         if buf:
@@ -642,6 +689,25 @@ def _as_list(x: str | list[str] | None) -> list[str]:
     return [] if not x else [x] if isinstance(x, str) else list(x)
 
 
+def split_prefix(src: str) -> tuple[tuple[int, ...], str]:
+    """'10.25=page.wiki' → ((10, 25), 'page.wiki'): a page that holds one unit and numbers only its verses."""
+    m = None if re.match(r"^https?://", src) else _PREFIXED.match(src)
+    return (tuple(int(x) for x in m[1].split(".")), m[2]) if m else ((), src)
+
+
+def apply_prefix(parsed: Parsed, prefix: tuple[int, ...]) -> None:
+    """Give every verse of a one-unit page its full address: a short path is completed from the page's unit
+    (॥ 7 ॥ on page 10.25 → 10.25.7); a full one must agree with it (else counted as `prefix_mismatch`)."""
+    depth = len(prefix) + 1
+    for v in parsed.verses:
+        if len(v.path) < depth:
+            v.path = prefix[:depth - len(v.path)] + v.path
+        elif v.path[:len(prefix)] != prefix:
+            parsed.stats["prefix_mismatch"] += 1
+    parsed.names = {prefix if k in ((), (0,)) else (prefix[:depth - 1 - len(k)] + k if len(k) < depth - 1 else k): n
+                    for k, n in parsed.names.items()}
+
+
 def _refresh_clean(pack: Path, corpus: str) -> None:
     """--refresh: remove only what new-text generates (agent / hand-curated files are kept)."""
     for f in (pack / "corpus" / corpus).glob("*.jsonl") if (pack / "corpus" / corpus).exists() else []:
@@ -674,7 +740,12 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
         raw_dir = root / "data/raw" / slug
 
         def local(xs):  # recorded sources live in data/raw/<slug>/ (or are URLs, fetched again)
-            return [x if re.match(r"^https?://", x) else str(raw_dir / x) for x in xs]
+            out = []
+            for x in xs:
+                prefix, x = split_prefix(x)
+                x = x if re.match(r"^https?://", x) else str(raw_dir / x)
+                out.append(f"{'.'.join(map(str, prefix))}={x}" if prefix else x)
+            return out
 
         from_text = from_text or local(rec.get("from_text", []))
         gloss = gloss or local(rec.get("gloss", []))
@@ -689,11 +760,14 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
     parsed = Parsed([])
     shas, wheres, blobs = [], [], []
     for s in srcs:
+        prefix, s = split_prefix(s)
         data, where = _read_source(s, slug, root)
         blobs.append(data)
         shas.append(hashlib.sha256(data).hexdigest())
         wheres.append(where)
         p = parse_source(data.decode("utf-8-sig"), _kind(s))
+        if prefix:
+            apply_prefix(p, prefix)
         parsed.verses += p.verses
         parsed.names.update(p.names)
         parsed.stats.update(p.stats)
@@ -889,11 +963,13 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
     def rel(xs: list[str]) -> list[str]:
         out = []
         for x in xs:
+            prefix, x = split_prefix(x)
+            tag = f"{'.'.join(map(str, prefix))}=" if prefix else ""
             if re.match(r"^https?://", x):
-                out.append(x)
+                out.append(tag + x)
                 continue
             p = Path(x).resolve()
-            out.append(p.relative_to(raw_dir).as_posix() if raw_dir in p.parents else p.name)
+            out.append(tag + (p.relative_to(raw_dir).as_posix() if raw_dir in p.parents else p.name))
         return out
 
     write_json(ingest_p, {k: v for k, v in {
