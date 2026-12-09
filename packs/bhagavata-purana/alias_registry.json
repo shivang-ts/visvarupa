@@ -314,17 +314,17 @@
     {
       "aliases": [
         {
-          "a": "bandhaḥ",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
           "a": "bandhaṃ",
           "lang": "sa",
           "t": "inflected"
         },
         {
           "a": "bandho",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bandhād",
           "lang": "sa",
           "t": "inflected"
         },
@@ -389,11 +389,6 @@
         },
         {
           "a": "bhāvānāṃ",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
-          "a": "bhāvāt",
           "lang": "sa",
           "t": "inflected"
         },
@@ -501,11 +496,6 @@
           "t": "inflected"
         },
         {
-          "a": "bhūto",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
           "a": "bhūtānāṃ",
           "lang": "sa",
           "t": "inflected"
@@ -608,11 +598,6 @@
         },
         {
           "a": "cittena",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
-          "a": "citto",
           "lang": "sa",
           "t": "inflected"
         }
@@ -840,6 +825,11 @@
       "aliases": [
         {
           "a": "dvandvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "dvandvān",
           "lang": "sa",
           "t": "inflected"
         }
@@ -1196,6 +1186,11 @@
           "t": "inflected"
         },
         {
+          "a": "jīvānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
           "a": "jīvāḥ",
           "lang": "sa",
           "t": "inflected"
@@ -1262,22 +1257,7 @@
           "t": "inflected"
         },
         {
-          "a": "kalpena",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
           "a": "kalpo",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
-          "a": "kalpā",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
-          "a": "kalpād",
           "lang": "sa",
           "t": "inflected"
         },
@@ -1374,13 +1354,7 @@
       "label": "Kāma"
     },
     {
-      "aliases": [
-        {
-          "a": "karmād",
-          "lang": "sa",
-          "t": "inflected"
-        }
-      ],
+      "aliases": [],
       "id": "bhag:concept/karman",
       "kind": "concept",
       "label": "Karma"
@@ -1729,6 +1703,11 @@
         },
         {
           "a": "mokṣaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mokṣāya",
           "lang": "sa",
           "t": "inflected"
         },
@@ -2481,6 +2460,11 @@
           "a": "saṃsāraḥ",
           "lang": "sa",
           "t": "inflected"
+        },
+        {
+          "a": "saṃsārāt",
+          "lang": "sa",
+          "t": "inflected"
         }
       ],
       "id": "bhag:concept/samsara",
@@ -3001,6 +2985,11 @@
     {
       "aliases": [
         {
+          "a": "sṛṣṭau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
           "a": "sṛṣṭiḥ",
           "lang": "sa",
           "t": "inflected"
@@ -3024,6 +3013,11 @@
         },
         {
           "a": "sukham",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sukhasya",
           "lang": "sa",
           "t": "inflected"
         },
@@ -4997,11 +4991,6 @@
           "t": "inflected"
         },
         {
-          "a": "sanatkumārād",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
           "a": "sanatkumārāya",
           "lang": "sa",
           "t": "inflected"
@@ -5092,6 +5081,11 @@
     {
       "aliases": [
         {
+          "a": "śeṣasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
           "a": "śeṣaṃ",
           "lang": "sa",
           "t": "inflected"
@@ -5103,11 +5097,6 @@
         },
         {
           "a": "śeṣā",
-          "lang": "sa",
-          "t": "inflected"
-        },
-        {
-          "a": "śeṣād",
           "lang": "sa",
           "t": "inflected"
         },
@@ -5608,6 +5597,11 @@
           "t": "inflected"
         },
         {
+          "a": "vyāso",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
           "a": "vyāsāya",
           "lang": "sa",
           "t": "inflected"
@@ -5665,6 +5659,16 @@
       "aliases": [
         {
           "a": "aṅgaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "aṅgeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "aṅgo",
           "lang": "sa",
           "t": "inflected"
         }
@@ -5842,6 +5846,11 @@
         },
         {
           "a": "laṃkāyā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "laṅkāṃ",
           "lang": "sa",
           "t": "inflected"
         }

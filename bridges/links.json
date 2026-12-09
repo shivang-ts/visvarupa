@@ -315,7 +315,7 @@
       "s": "ashta:concept/bhavana",
       "status": "auto",
       "t": "canon:concept/bhavana",
-      "why": "Bhāvanā: named in 3 Sacred Texts"
+      "why": "Bhāvanā: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2139,21 +2139,6 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "bhp:3.29.16"
-        }
-      ],
-      "s": "bhag:concept/bhavana",
-      "status": "auto",
-      "t": "canon:concept/bhavana",
-      "why": "Bhāvanā: named in 3 Sacred Texts"
-    },
-    {
-      "basis": "derived",
-      "kind": "hub",
-      "method": "label-key",
-      "p": "INSTANCE_OF",
-      "prov": [
-        {
           "locus": "bhp:8.19.41"
         }
       ],
@@ -3309,7 +3294,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "bhp:11.28.12"
+          "locus": "bhp:6.16.44"
         }
       ],
       "s": "bhag:concept/samsara",
@@ -3624,7 +3609,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "bhp:6.19.11"
+          "locus": "bhp:6.16.9"
         }
       ],
       "s": "bhag:concept/sukshma",
@@ -9600,7 +9585,7 @@
       "s": "yoga:concept/bhavana",
       "status": "auto",
       "t": "canon:concept/bhavana",
-      "why": "Bhāvanā: named in 3 Sacred Texts"
+      "why": "Bhāvanā: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -11934,7 +11919,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "bhp:9.13.1"
+          "locus": "bhp:6.15.13"
         }
       ],
       "s": "bhag:person/vasishtha",
@@ -12279,7 +12264,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "bhp:9.10.24"
+          "locus": "bhp:9.10.16"
         }
       ],
       "s": "bhag:place/lanka",
@@ -12504,7 +12489,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "bhp:9.2.1"
+          "locus": "bhp:6.16.14"
         }
       ],
       "s": "bhag:place/yamuna",

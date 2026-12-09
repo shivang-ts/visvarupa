@@ -179,11 +179,24 @@ def select() -> None:
     items.append({"id": "bhag:gloss", "kind": "gloss-gap",
                   "note": "No public-domain Indian English translation of the Bhāgavata is available as text: "
                           "M.N. Dutt (Calcutta, 1895) is not digitised; Chatterjee (1895) is page images of "
-                          "skandha 1–2 only. Study renderings (visvarupa gloss) are the route; none yet."})
+                          "skandha 1–2 only. Study renderings (visvarupa gloss, status review) cover 10.8–9, "
+                          "10.15–16, 10.24–25 and 10.80–81; every other verse has no English yet."})
+    items.append({"id": "bhag:speakers", "kind": "speaker-turns",
+                  "note": "Speaker turns come from the page's speaker lines and run until the next one. This "
+                          "edition often does not mark the narrator's return (e.g. Śuka resumes at 10.81.5 after "
+                          "'śrībhagavān uvāca') or a speech introduced in prose (Indra in 10.25.3–7), so some "
+                          "turns overreach. The extraction queue's speakers[] resolves them; the study renderings "
+                          "follow the Sanskrit's own persons, never the turn label."})
     items.append({"id": "bhag:extraction", "kind": "extraction",
                   "note": "Only hub tags and speaker turns so far. Figures, places and events of the Bhāgavata "
-                          "(Yaśodā, Nanda, Kāliya, Govardhana, Sudāmā …) come from `visvarupa queue build "
-                          "bhagavata-purana`; skandha 10 first."})
+                          "(Yaśodā, Nanda, Kāliya, Govardhana, the brāhmaṇa friend of 10.80–81 …) come from "
+                          "`visvarupa queue build bhagavata-purana`; skandha 10 first."})
+    items.append({"id": "bhag:readings", "kind": "source-readings",
+                  "note": "Readings the translators flagged as likely source slips (rendered by sense, worth a "
+                          "check against an edition): 10.16.12 'yāsannabhaya' (āsanna-bhaya), 10.80.4 "
+                          "'ubhayaliṅgamānaṃ ettad' (ānamet tad), 10.80.38 'bhṛśamtatra … mahur', 10.81.21 "
+                          "'niyagṛha' (nija-), 10.81.22 'kamuda' (kumuda), 10.81.31 'ratnadīpā' (-dīpān), "
+                          "10.25.22 '-mānasaḥ' (-mānasāḥ), 10.8.29 'bhinnatti' (bhinatti)."})
     if PACK.exists():
         (PACK / "TODO_REPAIR.json").write_text(json.dumps({"count": len(items), "items": items},
                                                           ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

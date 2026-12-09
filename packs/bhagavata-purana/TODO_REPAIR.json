@@ -1,5 +1,5 @@
 {
-  "count": 132,
+  "count": 128,
   "items": [
     {
       "id": "bhag:chapter/1.1",
@@ -222,39 +222,9 @@
       "note": "Wikisource page withheld: verse numbering runs [31, 32, 44, 45, 46] where 1…N is expected. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
     },
     {
-      "id": "bhag:chapter/6.10",
-      "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
-    },
-    {
-      "id": "bhag:chapter/6.11",
-      "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
-    },
-    {
       "id": "bhag:chapter/6.12",
       "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
-    },
-    {
-      "id": "bhag:chapter/6.14",
-      "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
-    },
-    {
-      "id": "bhag:chapter/6.15",
-      "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
-    },
-    {
-      "id": "bhag:chapter/6.16",
-      "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
-    },
-    {
-      "id": "bhag:chapter/6.17",
-      "kind": "source-repair",
-      "note": "Wikisource page withheld: 1 verse numbers repeat. Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
+      "note": "Wikisource page withheld: verse(s) [27, 28, 29] do not read like GRETIL's (shifted or inserted text). Fix the page on Wikisource (or add a verified source), then re-run pipeline/scripts/bhagavata_pages.py fetch + select and new-text --refresh."
     },
     {
       "id": "bhag:chapter/6.18",
@@ -654,12 +624,22 @@
     {
       "id": "bhag:gloss",
       "kind": "gloss-gap",
-      "note": "No public-domain Indian English translation of the Bhāgavata is available as text: M.N. Dutt (Calcutta, 1895) is not digitised; Chatterjee (1895) is page images of skandha 1–2 only. Study renderings (visvarupa gloss) are the route; none yet."
+      "note": "No public-domain Indian English translation of the Bhāgavata is available as text: M.N. Dutt (Calcutta, 1895) is not digitised; Chatterjee (1895) is page images of skandha 1–2 only. Study renderings (visvarupa gloss, status review) cover 10.8–9, 10.15–16, 10.24–25 and 10.80–81; every other verse has no English yet."
+    },
+    {
+      "id": "bhag:speakers",
+      "kind": "speaker-turns",
+      "note": "Speaker turns come from the page's speaker lines and run until the next one. This edition often does not mark the narrator's return (e.g. Śuka resumes at 10.81.5 after 'śrībhagavān uvāca') or a speech introduced in prose (Indra in 10.25.3–7), so some turns overreach. The extraction queue's speakers[] resolves them; the study renderings follow the Sanskrit's own persons, never the turn label."
     },
     {
       "id": "bhag:extraction",
       "kind": "extraction",
-      "note": "Only hub tags and speaker turns so far. Figures, places and events of the Bhāgavata (Yaśodā, Nanda, Kāliya, Govardhana, Sudāmā …) come from `visvarupa queue build bhagavata-purana`; skandha 10 first."
+      "note": "Only hub tags and speaker turns so far. Figures, places and events of the Bhāgavata (Yaśodā, Nanda, Kāliya, Govardhana, the brāhmaṇa friend of 10.80–81 …) come from `visvarupa queue build bhagavata-purana`; skandha 10 first."
+    },
+    {
+      "id": "bhag:readings",
+      "kind": "source-readings",
+      "note": "Readings the translators flagged as likely source slips (rendered by sense, worth a check against an edition): 10.16.12 'yāsannabhaya' (āsanna-bhaya), 10.80.4 'ubhayaliṅgamānaṃ ettad' (ānamet tad), 10.80.38 'bhṛśamtatra … mahur', 10.81.21 'niyagṛha' (nija-), 10.81.22 'kamuda' (kumuda), 10.81.31 'ratnadīpā' (-dīpān), 10.25.22 '-mānasaḥ' (-mānasāḥ), 10.8.29 'bhinnatti' (bhinatti)."
     }
   ]
 }
